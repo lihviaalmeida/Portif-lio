@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alunos - Gerenciamento de Portfólio</title>
+    <link rel="stylesheet" href="aluno.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>Meu Portfólio</h2>
+    <a href="Portifolio.html">Início</a>
+    <a href="Aluno.html" class="ativo">Alunos</a>
+    <a href="Turma.html">Turmas</a>
+    <a href="Projetos.html">Projetos</a>
+ 
+</aside>
+
+<main class="conteudo">
+    <h1>Cadastro de Alunos</h1>
+    <p>Gerencie os alunos cadastrados no sistema.</p>
+
+    <section class="cadastro">
+        <h2>Novo Aluno</h2>
+
+        <form>
+            <label>Nome completo</label>
+            <input type="text" placeholder="Digite o nome">
+
+            <label>E-mail</label>
+            <input type="email" placeholder="Digite o e-mail">
+
+            <label>Turma</label>
+            <select>
+                <option>Selecione uma turma</option>
+                <option>Informática</option>
+                <option>Desenvolvimento de Sistemas</option>
+            </select>
+
+            <label>Biografia</label>
+            <textarea placeholder="Conte um pouco sobre o aluno"></textarea>
+
+            <label>Habilidades</label>
+            <input type="text" placeholder="Digite as habilidades">
+
+            <label>Tecnologias conhecidas</label>
+            <input type="text" placeholder="HTML, CSS, C#, SQL">
+
+            <button type="submit">Cadastrar Aluno</button>
+        </form>
+    </section>
+
+    <section class="listagem">
+        <h2>Alunos Cadastrados</h2>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Turma</th>
+                <th>Ações</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Maria Silva</td>
+                <td>maria@email.com</td>
+                <td>Informática</td>
+                <td><button>Editar</button> <button>Excluir</button></td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+</body>
+</html>

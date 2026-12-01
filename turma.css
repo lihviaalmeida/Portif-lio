@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5EBE7;
+    color: #3B2418;
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #3B2418;
+    padding: 30px 20px;
+    min-height: 100vh;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    color: #DAB6B8;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.ativo {
+    background: #B98289;
+    color: #3B2418;
+    transform: translateX(5px);
+}
+
+.conteudo {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.conteudo h1 {
+    margin-bottom: 10px;
+}
+
+.conteudo p {
+    color: #92705A;
+    margin-bottom: 30px;
+}
+
+.cadastro,
+.listagem {
+    background: #FFFAF8;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #DAB6B8;
+    box-shadow: 0 3px 10px rgba(59,36,24,0.08);
+}
+
+.cadastro h2,
+.listagem h2 {
+    color: #654333;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DAB6B8;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #B98289;
+}
+
+button {
+    background: #654333;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #B98289;
+    color: #3B2418;
+    transform: translateY(-3px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #654333;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #DAB6B8;
+}
+
+tr:hover td {
+    background: #F5EBE7;
+}
+
+@media (max-width: 750px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .conteudo {
+        padding: 18px;
+    }
+}
