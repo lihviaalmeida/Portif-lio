@@ -1,4 +1,4 @@
-/* CONFIGURAÇÕES GERAIS */
+
 
 * {
     margin: 0;
@@ -259,44 +259,6 @@ body {
 }
 
 
-/* CONTATO */
-
-.contato {
-    background-color: #795e52;
-    text-align: center;
-    padding: 35px 20px;
-}
-
-.contato h2 {
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.contato p {
-    color: #e4d5d0;
-    margin-bottom: 20px;
-}
-
-.links-contato {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.links-contato a {
-    text-decoration: none;
-    background-color: #92705a;
-    color: #fff;
-    padding: 10px 20px;
-    border-radius: 6px;
-    transition: 0.3s;
-}
-
-.links-contato a:hover {
-    background-color: #b98289;
-}
-
 
 /* RODAPÉ */
 
@@ -390,4 +352,65 @@ footer {
         padding: 25px 20px;
     }
 
+}
+
+/* RESPONSIVIDADE PARA TODOS OS DISPOSITIVOS */
+
+/* Configuração geral */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablets e notebooks menores */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+
+    .projetos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .projetos {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+    h2 {
+        font-size: clamp(17px, 4vw, 23px);
+    }
+
+    button {
+        max-width: 100%;
+    }
 }
