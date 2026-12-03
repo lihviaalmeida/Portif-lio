@@ -1,4 +1,5 @@
 
+
 * {
     margin: 0;
     padding: 0;
@@ -11,6 +12,7 @@ body {
     color: #3B2418;
     display: flex;
     min-height: 100vh;
+    width: 100%;
 }
 
 .sidebar {
@@ -163,5 +165,36 @@ tr:hover td {
 
     .conteudo {
         padding: 18px;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+/* Ajustes para celulares menores */
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 20px 15px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 25px;
+    }
+
+    .conteudo {
+        padding: 15px;
+    }
+
+    .cadastro,
+    .listagem {
+        padding: 18px;
+    }
+
+    th,
+    td {
+        padding: 10px;
     }
 }
